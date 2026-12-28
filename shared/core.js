@@ -1,3 +1,4 @@
+{ const s = document.createElement('script'); s.src = new URL('switch.js', document.currentScript.src); document.head.append(s); }
 // Shared behaviour for the three prototypes. Each design supplies window.THEME = { home(h), card(p, h), tabs? }.
 (() => {
   const D = window.DATA, T = window.THEME, KEY = 'orouba-proto-' + T.id;

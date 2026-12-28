@@ -1,3 +1,4 @@
+{ const s = document.createElement('script'); s.src = new URL('../shared/switch.js', document.currentScript.src); document.head.append(s); }
 const U='https://oroubacoffee.com/wp-content/uploads/';
 const img=(p,alt,cls='')=>`<img src="${U+p}" alt="${alt}" class="${cls}" loading="lazy">`;
 // [name, price ج.م, category, image, pack colour]
