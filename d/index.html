@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بن العروبة - بن طازة من 1945</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+/* Direction D: clean professional store. White page, big type, colour taken from the packs. */
+:root{--bg:#fff;--card:#f5f3f0;--ink:#1d120c;--muted:#6a5d54;--line:#e8e3dd;--accent:#c2530f;--accent-text:#b24a0a;--on-accent:#fff;--radius:16px;--display:'Tajawal',sans-serif;--body:'Tajawal',sans-serif;--blue:#1b98d5;--orange:#ee8a1d;--toast:16px}
+body{font-size:17px}
+h1,h2{font-weight:900;letter-spacing:0}
+h1{font-size:clamp(34px,6vw,56px)}h2{font-size:clamp(26px,4vw,36px)}
+.wrap{width:min(1240px,100% - 32px)}
+.btn{border-radius:40px;min-height:52px;padding-inline:28px}
+.chip{border-radius:40px}
+svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.announce{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:8px 12px}
+header{position:sticky;top:0;z-index:20;background:#fffffff2;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;padding-block:10px}
+.logo{margin-inline-end:auto}.logo img{height:48px;width:auto}
+.desk{display:none}
+.icon{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;text-decoration:none;font-weight:700;background:none;border:0}
+details.menu summary{list-style:none;cursor:pointer}
+details.menu nav{position:absolute;inset-inline:0;top:100%;background:#fff;border-block:1px solid var(--line);padding:8px 16px 16px;box-shadow:0 20px 30px #0001}
+details.menu nav a{display:block;padding:12px 0;font-size:19px;font-weight:700;text-decoration:none;border-bottom:1px solid var(--line)}
+/* hero */
+.hero{display:grid;gap:12px;padding-block:16px}
+.pitch{background:var(--ink);color:#fff;border-radius:24px;padding:32px 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px}
+.pitch h1{font-size:clamp(42px,7vw,78px);line-height:1.15}
+.pitch h1 em{font-style:normal;color:var(--orange)}
+.pitch p{color:#d9cfc7;font-size:19px;max-width:38ch}
+.pitch .actions{display:flex;flex-wrap:wrap;gap:10px}
+.pitch .ghost{color:#fff;border-color:#ffffff55}
+.shot{border-radius:24px;overflow:hidden;min-height:300px}
+.shot img{width:100%;height:100%;object-fit:cover;aspect-ratio:1}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pack{border-radius:20px;padding:8px;display:flex;flex-direction:column;text-decoration:none;color:#fff}
+.pack img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}
+.pack b{font-size:16px;font-weight:800;line-height:1.3;margin:8px 4px 0}
+.pack span{margin:0 4px 4px;font-size:14px}
+/* trust */
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-block:1px solid var(--line);padding-block:22px}
+.trust div{display:flex;gap:10px;align-items:center}
+.trust svg{width:32px;height:32px;color:var(--accent)}
+.trust b{display:block;line-height:1.4}.trust small{display:block;font-size:14px;color:var(--muted)}
+/* sections */
+.head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:6px}
+.head a{white-space:nowrap;font-weight:700;padding-block:8px}
+.cathead{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+.cathead a{background:var(--card);border-radius:20px;overflow:hidden;text-decoration:none;text-align:center;font-weight:800;padding-bottom:12px}
+.cathead img{width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:10px}
+.cathead a:hover img,.card:hover img{transform:scale(1.04)}
+.cathead img,.card img{transition:transform .35s}
+.card{display:flex;flex-direction:column}
+.card .pic{position:relative;display:block;border-radius:20px;overflow:hidden;background:var(--card)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.tag{position:absolute;top:10px;inset-inline-start:10px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:2px 12px;border-radius:30px}
+.card h3{margin-top:12px;font-size:17px;font-weight:800;flex:1}.card h3 a{text-decoration:none}
+.card .price{font-size:20px;color:var(--ink);font-weight:900}.card .price small{color:var(--muted)}
+.card .add{min-height:46px;margin-top:8px;font-size:15px;padding-inline:10px}
+.quizband{display:grid;gap:20px;background:var(--orange);border-radius:28px;padding:28px 22px;align-items:center;color:var(--ink)}
+.quizband p{font-size:19px;margin-block:8px 18px;max-width:40ch}
+.quizband .btn{background:var(--ink);border-color:var(--ink);color:#fff}
+.quizband ol{list-style:none;display:grid;gap:8px}
+.quizband li{background:#fff;border-radius:40px;padding:12px 20px;font-weight:700}
+.story{max-width:none;display:grid;gap:24px;align-items:center}
+.story-img{width:100%;border-radius:24px;aspect-ratio:1;object-fit:cover}
+.year{font-size:clamp(90px,20vw,190px);font-weight:900;line-height:1;color:var(--accent)}
+.nums{display:flex;gap:32px;margin-block:20px}.nums b{display:block;font-size:36px;font-weight:900}
+.govs{display:grid;gap:10px;margin-top:16px}
+.govs div{border:1.5px solid var(--line);border-radius:20px;padding:20px}.govs b{display:block;font-size:24px;color:var(--accent-text)}
+footer{background:var(--ink);color:#fff;border:0;margin-top:48px}
+.foot{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-block:44px}
+.foot h3{font-size:16px;margin-bottom:8px}.foot a{display:block;padding:8px 0;color:#d9cfc7;text-decoration:none}
+.foot .wide{grid-column:1/-1}.foot .big{font-size:40px;font-weight:900;color:var(--orange)}
+/* inner pages */
+.gallery .main,.thumbs button{border-radius:16px}
+.cats{margin-bottom:8px}
+@media(min-width:720px){
+  .cathead{grid-template-columns:repeat(5,1fr);gap:16px}
+  .trust{grid-template-columns:repeat(4,1fr)}
+  .govs{grid-template-columns:repeat(3,1fr)}
+  .quizband{grid-template-columns:1.2fr 1fr;padding:48px}
+  .story{grid-template-columns:1fr 1fr;gap:56px}
+  .foot{grid-template-columns:2fr 1fr 1fr 1.4fr}.foot .wide{grid-column:auto}
+  .grid{grid-template-columns:repeat(4,1fr)}
+}
+@media(min-width:1000px){
+  details.menu{display:none}
+  .desk{display:flex;gap:26px;margin-inline-end:auto;font-weight:700}.desk a{text-decoration:none;padding-block:10px}.desk a[data-on]{color:var(--accent-text)}
+  .logo{margin-inline-end:20px}
+  .hero{grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto}
+  .pitch{padding:56px}.packs{grid-column:1/-1;gap:12px}
+  .pack{flex-direction:row;align-items:center;gap:16px;padding:12px}
+  .pack img{width:130px}.pack b{display:block;font-size:22px}.pack span{font-size:17px}
+}
+</style>
+</head>
+<body>
+<div class="announce">توصيل للقاهرة والجيزة خلال يومين · الدفع كاش عند الاستلام</div>
+<header><div class="wrap bar" style="padding-block:10px">
+  <details class="menu"><summary class="icon" aria-label="القائمة"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+    <nav><a href="#/shop">كل المنتجات</a><a href="#/shop/turkish">بن تركي</a><a href="#/shop/espresso">إسبريسو</a><a href="#/quiz">اختار قهوتك</a><a href="#/branches">الفروع</a><a href="#/story">قصتنا</a></nav></details>
+  <a class="logo" href="#/"><img alt="بن العروبة"></a>
+  <nav class="desk"><a href="#/shop" data-nav="shop">كل المنتجات</a><a href="#/shop/turkish">بن تركي</a><a href="#/shop/espresso">إسبريسو</a><a href="#/shop/french">فرنساوي وعربي</a><a href="#/quiz" data-nav="quiz">اختار قهوتك</a><a href="#/branches" data-nav="branches">الفروع</a><a href="#/story" data-nav="story">قصتنا</a></nav>
+  <a class="icon" href="tel:15708" aria-label="الخط الساخن 15708"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></a>
+  <a class="icon" href="#/cart" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 016 0v2"/></svg><span data-count hidden></span></a>
+</div></header>
+<main id="app"></main>
+<footer><div class="wrap foot">
+  <div class="wide"><p class="big">15708</p><p>بن العروبة · 103 شارع التحرير، الدقي</p></div>
+  <div><h3>تسوق</h3><a href="#/shop/turkish">بن تركي</a><a href="#/shop/espresso">إسبريسو وكبسولات</a><a href="#/shop/instant">سريعة التحضير</a><a href="#/shop/tools">أدوات القهوة</a></div>
+  <div><h3>العروبة</h3><a href="#/story">قصتنا</a><a href="#/branches">الفروع</a><a href="#/quiz">اختار قهوتك</a></div>
+  <div><h3>تواصل معنا</h3><a href="mailto:info@oroubacoffee.com">info@oroubacoffee.com</a><a href="tel:15708">الخط الساخن 15708</a></div>
+</div></footer>
+<dialog id="sheet"></dialog><div id="toast" role="status"></div>
+<script src="../shared/data.js"></script>
+<script>
+document.querySelector('.logo img').src = DATA.img.logo;
+document.addEventListener('click', e => { const m = document.querySelector('details.menu'); if (!e.target.closest('summary')) m.open = false; });
+const icon = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+window.THEME = {
+  id: 'd',
+  card: (p, h) => `<article class="card"><a class="pic" href="#/p/${p.id}"><img loading="lazy" src="${p.variants[0].img}" alt="${p.name}">${p.tag ? `<span class="tag">${p.tag}</span>` : ''}</a>
+    <h3><a href="#/p/${p.id}">${p.name}</a></h3><span class="price">${p.variants.some(v => v.price !== h.from(p)) ? '<small>من </small>' : ''}${h.money(h.from(p))}</span>${h.addBtn(p)}</article>`,
+  home: h => {
+    const o = h.prod('orouba'), pick = (roast, spice) => o.variants.find(v => v.o.roast === roast && v.o.spice === spice);
+    const packs = [['فاتح', 'سادة', 'سادة فاتح', 'var(--blue)', 'var(--ink)'], ['وسط', 'سادة', 'سادة وسط', 'var(--orange)', 'var(--ink)'], ['وسط', 'محوج', 'محوج وسط', 'var(--ink)', '#fff']];
+    const row = (title, ids, link) => `<section class="wrap"><div class="head"><h2>${title}</h2><a href="${link}">عرض الكل ←</a></div><div class="grid">${ids.map(id => THEME.card(h.prod(id), h)).join('')}</div></section>`;
+    return `
+    <section class="wrap hero">
+      <div class="pitch"><h1>بن العروبة<br><em>طازة من 1945</em></h1><p>بن تركي وإسبريسو وفرنساوي، من التحميص لباب بيتك. ادفع كاش أو استلم من أقرب فرع.</p>
+        <div class="actions"><a class="btn" href="#/shop">تسوق دلوقتي</a><a class="btn ghost" href="#/quiz">اختار قهوتك</a></div></div>
+      <div class="shot"><img src="${h.img.pour}" alt="صب القهوة التركي في فنجان العروبة" fetchpriority="high"></div>
+      <div class="packs">${packs.map(([r, s, name, bg, fg]) => { const v = pick(r, s); return `<a class="pack" href="#/p/orouba" style="background:${bg};color:${fg}"><img src="${v.img}" alt="توليفة العروبة ${name}"><div><b>${name}</b><span>${h.money(v.price)}</span></div></a>`; }).join('')}</div>
+    </section>
+    <section class="wrap"><div class="trust">
+      <div>${icon('M3 7h11v10H3zM14 10h4l3 3v4h-7M7 19a2 2 0 100-4 2 2 0 000 4M18 19a2 2 0 100-4 2 2 0 000 4')}<p><b>توصيل سريع</b><small>يومين للقاهرة والجيزة</small></p></div>
+      <div>${icon('M3 6h18v12H3zM12 15a3 3 0 100-6 3 3 0 000 6')}<p><b>كاش عند الاستلام</b><small>من غير دفع مقدم</small></p></div>
+      <div>${icon('M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11zM12 12a2 2 0 100-4 2 2 0 000 4')}<p><b>12 فرع</b><small>اطلب واستلم من الأقرب</small></p></div>
+      <div>${icon('M4 9h13v5a6 6 0 01-12 0zM17 10h2a2 2 0 010 4h-2M8 3v3M12 3v3')}<p><b>من 1945</b><small>خبرة في البن</small></p></div></div></section>
+    <section class="wrap"><h2>تسوق حسب النوع</h2><div class="cathead">${[['turkish', 'بن تركي', 'special'], ['espresso', 'إسبريسو وكبسولات', 'espresso'], ['french', 'فرنساوي وعربي', 'french'], ['instant', 'سريعة التحضير', 'ready'], ['tools', 'أدوات القهوة', 'burner']].map(([c, n, id]) =>
+      `<a href="#/shop/${c}"><img loading="lazy" src="${h.prod(id).variants[0].img}" alt="">${n}</a>`).join('')}</div></section>
+    ${row('بن تركي', ['orouba', 'special', 'sachets', 'arabic'], '#/shop/turkish')}
+    <section class="wrap"><div class="quizband"><div><h2>مش عارف تختار إيه؟</h2><p>3 أسئلة، ونرشح لك التحميص والتحويجة المناسبة لمزاجك.</p><a class="btn" href="#/quiz">ابدأ الاختيار</a></div>
+      <ol><li>1 · بتحب فنجانك إزاي؟</li><li>2 · سادة ولا محوج؟</li><li>3 · يومي ولا مخصوص؟</li></ol></div></section>
+    ${row('للماكينة وللسرعة', ['espresso', 'capsules', 'french', 'ready'], '#/shop')}
+    <section class="wrap story"><img class="story-img" loading="lazy" src="${h.img.cover}" alt="عبوات توليفة العروبة"><div><p class="year">1945</p><h2>من فرع واحد في الدقي</h2><p class="desc">بدأنا ببيع البن المطحون طازة في شارع التحرير، والنهارده في القاهرة والجيزة والمنصورة وطنطا.</p><div class="nums"><p><b>12</b>فرع</p><p><b>80+</b>سنة خبرة</p></div><a class="btn ghost" href="#/story">اقرأ قصتنا</a></div></section>
+    <section class="wrap"><h2>بيقدموا ويبيعوا قهوتنا</h2>${h.partners()}</section>
+    <section class="wrap"><h2>طلبك يوصلك إمتى؟</h2><div class="govs">${h.D.gov.map(g => `<div><b>${g[1]}</b>${g[0]}</div>`).join('')}</div></section>`;
+  }
+};
+</script>
+<script src="../shared/core.js"></script>
+</body>
+</html>

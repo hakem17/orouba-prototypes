@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-design="4">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فروع بن العروبة</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<script>try{var m=new URLSearchParams(location.search).get('motion');if(m)localStorage.setItem('motion',m);m=localStorage.getItem('motion');if(m==='on'||(m!=='off'&&!matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('motion')}catch(e){}</script>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="../rtl.css">
+</head>
+<body data-page="branches" data-product>
+<main>
+
+<div class="top"><h1>اعرف أقرب<br><em>فرع.</em></h1><p class="lead">أو اتصل بالخط الساخن <a class="link" href="tel:15708">15708</a>.</p></div>
+<section style="padding-top:32px"><div class="filters" id="chips"></div><div class="branches" id="list"></div></section>
+</main>
+<script src="../app.js"></script>
+<script src="ui.js"></script>
+<script>
+const B=[
+['الفرع الرئيسي','103 شارع التحرير، ميدان الدقي','33345734, 33363728','الجيزة'],
+['الدقي','27 شارع التحرير، الدقي','333861143, 37619024','الجيزة'],
+['مصر الجديدة','13 شارع الخليفة المأمون، أمام منزل الزعيم عبد الناصر','22910085, 24180644','القاهرة'],
+['6 أكتوبر','المحور المركزي، أمام جهاز مدينة 6 أكتوبر','01128282881','الجيزة'],
+['المنصورة','شارع الجمهورية ناصية شارع جيهان','01115151596','الدلتا'],
+['المعادي','80 شارع 9، المعادي','15708','القاهرة'],
+['طنطا','شارع الجيش، طنطا، الغربية','01008619388','الدلتا'],
+['الكوربة','13 شارع الأهرام، الكوربة، مصر الجديدة','','القاهرة'],
+['الشيخ زايد','بوابة بلازا، شارع المستثمر، الحي الثامن','','الجيزة'],
+['التجمع الخامس','سي بارك مول','','القاهرة'],
+['مكرم عبيد','1 مكرم عبيد، المنطقة السادسة، مدينة نصر','','القاهرة'],
+['وسط البلد','27 عبد الخالق ثروت، تقاطع شارع شريف','','القاهرة']];
+let area='الكل';
+function show(){
+ $('#chips').innerHTML=['الكل','القاهرة','الجيزة','الدلتا'].map(a=>`<button class="chip" data-a="${a}" aria-pressed="${a===area}">${a}</button>`).join('');
+ $('#list').innerHTML=B.filter(b=>area==='الكل'||b[3]===area).map(([n,ad,ph])=>`<article class="branch"><h3>${n}</h3><p class="muted">${ad}</p><div>${ph?ph.split(', ').map(p=>`<a class="link" href="tel:${p}">${p}</a>`).join('<br>'):'<a class="link" href="tel:15708">الخط الساخن 15708</a>'}</div><a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('بن العروبة '+ad)}">الاتجاهات</a></article>`).join('');
+}
+$('#chips').onclick=e=>{if(e.target.dataset.a){area=e.target.dataset.a;show();$(`[data-a="${area}"]`).focus()}};
+show();</script>
+</body>
+</html>

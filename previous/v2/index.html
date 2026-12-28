@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-design="2">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بن العروبة، طازة من 1945</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="../rtl.css">
+</head>
+<body data-page="home">
+<main>
+<section class="hero"><div class="wrap">
+<h1>القهوة على طريقة <span class="gold">الدقي</span>.</h1>
+<div class="foot"><p class="lead">مطحون طازة من 1945. متحمص في مصنعنا، وبيتشرب في كل مصر.</p>
+<div class="row"><a class="btn" href="shop.html">تسوق القهوة</a><a class="btn ghost" href="branches.html">زور فرع</a></div></div></div></section>
+<div class="marquee" aria-hidden="true"><div><span>قهوة تركي</span>·<span>إسبريسو</span>·<span>كبسولات</span>·<span>ريدي كب</span>·<span>من 1945</span>·<span>قهوة تركي</span>·<span>إسبريسو</span>·<span>كبسولات</span>·<span>ريدي كب</span>·<span>من 1945</span>·<span>قهوة تركي</span>·<span>إسبريسو</span>·<span>كبسولات</span>·<span>ريدي كب</span>·<span>من 1945</span>·<span>قهوة تركي</span>·<span>إسبريسو</span>·<span>كبسولات</span>·<span>ريدي كب</span>·<span>من 1945</span>·</div></div>
+<section><div class="wrap picker" id="picker" style="--c:var(--light)">
+<div><h2>اختار فنجانك.</h2><div class="options" id="opts"></div>
+<p class="lead" id="note" aria-live="polite"></p><div class="row" style="margin-top:28px"><span class="price-big" id="price"></span><button class="btn" id="buy">أضف للسلة</button></div></div>
+<figure class="stage arch"><img id="shot" alt=""></figure></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="head"><h2>إسبريسو<br>وسريعة التحضير.</h2><a class="link" href="shop.html">كل المنتجات</a></div><div class="rail" id="rail" tabindex="0" aria-label="إسبريسو وقهوة سريعة التحضير"></div></div></section>
+<section style="padding-top:0"><div class="wrap story">
+<div><div class="year">1945</div><h2>فرع واحد في شارع التحرير.</h2><p class="lead" style="margin-block:24px 32px">فتحنا في الدقي نبيع البن المطحون طازة، وأغلبه تركي. ومؤسسنا الأستاذ محمد عبد الكريم بنى العلامة على الجودة العالية.</p><a class="btn ghost" href="about.html">اقرأ حكايتنا</a></div>
+<img class="arch" src="https://oroubacoffee.com/wp-content/uploads/2022/09/Orouba1-1-1.jpg" alt="بن العروبة" loading="lazy"></div></section>
+<section style="padding-top:0"><div class="wrap process"><img src="https://oroubacoffee.com/wp-content/uploads/slider/cache/b11f162554a5fe695839c9648ab0d5bd/2.jpg" alt="قهوة" loading="lazy"><div><h2>من الحبة للكيس.</h2><ol class="steps">
+<li><h3>التخزين والتنضيف</h3><p class="muted">الحبوب الخام بتتنضف من الشوائب وتبقى جاهزة للتحميص.</p></li>
+<li><h3>التحميص</h3><p class="muted">فاتح أو وسط أو غامق أو إسبريسو، كل واحد له طريقة تحميصه.</p></li>
+<li><h3>الطحن</h3><p class="muted">طحن بطريقة خاصة تحافظ على الجودة وتطلّع الفنجان المظبوط.</p></li>
+<li><h3>التعبئة</h3><p class="muted">تعبئة بماكينات حديثة من غير أي لمس بشري.</p></li></ol></div></div></section>
+<div class="partner-band"><div class="wrap"><h2>شركاؤنا بيقدموا قهوتنا</h2><div class="partners" data-partners></div></div></div>
+<section class="cta"><div class="wrap"><h2>12 فرع.<br>وخط ساخن واحد: <span class="gold">15708</span></h2><div class="row"><a class="btn" href="branches.html">اعرف أقرب فرع</a><a class="btn ghost" href="tel:15708">اتصل دلوقتي</a></div></div></section>
+</main>
+<script src="../app.js"></script>
+<script>
+$('#rail').innerHTML=[4,5,6,7,10,11,12,13].map(card).join('');
+const O=[[0,'light','تحميص فاتح','قهوة تركي سادة، تحميص فاتح. دوّر على الكيس الأزرق.'],[1,'medium','تحميص وسط','قهوة تركي سادة، تحميص وسط. دوّر على الكيس البرتقالي.'],[2,'cardamom','بالحبهان','قهوة تركي تحميص وسط بالحبهان. دوّر على الكيس الأسود.']];
+function pick(k){const[i,c,,note]=O[k];$('#picker').style.setProperty('--c',`var(--${c})`);$('#shot').src=U+P[i][3];$('#shot').alt=P[i][0];$('#note').textContent=note;$('#price').textContent=P[i][1]+' ج.م';$('#buy').dataset.add=i;
+[...$('#opts').children].forEach((b,n)=>b.setAttribute('aria-pressed',n===k))}
+$('#opts').innerHTML=O.map(([,c,t],k)=>`<button data-k="${k}" style="--c:var(--${c})">${t}</button>`).join('');
+$('#opts').onclick=e=>{if(e.target.dataset.k)pick(+e.target.dataset.k)};
+pick(0);</script>
+</body>
+</html>

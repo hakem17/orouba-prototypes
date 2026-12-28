@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بن العروبة - العنابي</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Readex+Pro:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+/* Direction G: boutique store. White and wine, one calligraphic word per heading, a banner and shelf per category. */
+:root{--bg:#fff;--card:#f7f5f3;--ink:#201416;--muted:#776a6c;--line:#ebe5e4;--accent:#5c1524;--accent-text:#5c1524;--on-accent:#fff;--radius:6px;--display:'Readex Pro',sans-serif;--body:'Readex Pro',sans-serif;--toast:16px}
+body{font-size:16px;font-weight:300}
+h1,h2,h3{font-weight:500}
+h2{font-size:clamp(28px,6vw,42px)}
+h2 em{font:700 1.15em 'Aref Ruqaa',serif;color:var(--accent)}
+svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1240px,100% - 24px)}
+.announce{background:var(--accent);color:#fff;text-align:center;font-size:13px;padding:8px 12px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding-block:8px}
+.logo img{height:46px;width:auto}
+.side{display:flex}.side.end{justify-content:flex-end}
+.icon{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:44px;min-height:44px;text-decoration:none;background:none;border:0}
+details summary{list-style:none;cursor:pointer}
+details nav{position:absolute;inset-inline:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px 20px}
+details nav a{display:block;padding:12px 0;text-decoration:none;border-bottom:1px solid var(--line)}
+.hero{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;background:#190c0e;color:#fff}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1a080bee,#1a080b22 65%)}
+.hero div{position:relative;z-index:1;padding-block:32px}
+.hero small{display:block;font-size:14px;opacity:.85}
+.hero h1{font:700 clamp(48px,11vw,96px) 'Aref Ruqaa',serif;line-height:1.35}
+.hero p{max-width:40ch;margin-bottom:18px}
+.hero .btn{background:#fff;border-color:#fff;color:var(--accent);min-width:220px}
+.rail{display:flex;gap:14px;overflow-x:auto;padding-block:16px;scrollbar-width:none}
+.round{flex:0 0 auto;width:96px;text-align:center;text-decoration:none;font-size:13px;line-height:1.5}
+.round img{width:96px;height:96px;border-radius:50%;object-fit:cover;background:var(--card);margin-bottom:8px}
+.badges{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-block:1px solid var(--line)}
+.badges div{background:#fff;padding:20px 10px;text-align:center;font-size:13px}
+.badges svg{width:30px;height:30px;color:var(--accent);margin-bottom:6px}
+.badges b{display:block;font-weight:500;font-size:14px}
+.duo{display:grid;gap:12px}
+.duo a{position:relative;display:block;border-radius:var(--radius);overflow:hidden;color:#fff;text-decoration:none;background:#190c0e}
+.duo img{width:100%;aspect-ratio:4/3;object-fit:cover;opacity:.7}
+.duo span{position:absolute;inset:auto 0 0;padding:20px;font-size:26px;font-weight:500}
+.duo small{display:block;font-size:14px;font-weight:300}
+.sub{color:var(--muted);max-width:56ch}
+.more{display:inline-block;border-bottom:1.5px solid var(--ink);text-decoration:none;font-weight:500;padding-block:8px;margin-top:4px}
+.shelf{display:grid;grid-auto-flow:column;grid-auto-columns:47%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:18px;scrollbar-width:thin}
+.shelf>*{scroll-snap-align:start}
+.grid{gap:10px}
+.card{display:flex;flex-direction:column}
+.card .pic{position:relative;display:block;background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.tag{position:absolute;top:8px;inset-inline-start:8px;background:var(--accent);color:#fff;font-size:12px;border-radius:30px;padding:1px 10px}
+.card h3{font-size:14px;margin-top:8px;font-weight:400}.card h3 a{text-decoration:none}
+.card .price{font-size:17px;font-weight:600;color:var(--ink)}
+.dotsrow{display:flex;flex-wrap:wrap;min-height:40px}
+.dot{width:40px;height:40px;border:0;background:none;display:grid;place-items:center}
+.dot i{width:20px;height:20px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 2px #fff;border:1px solid var(--line)}
+.dot[aria-pressed=true] i{border:2px solid var(--accent)}
+.card .add{width:100%;min-height:44px;font-size:14px;font-weight:500;margin-top:auto;padding-inline:6px}
+.banner{position:relative;display:block;margin-top:24px;background:#190c0e}
+.banner img{width:100%;height:clamp(260px,42vw,460px);object-fit:cover;opacity:.85}
+.quotes{display:grid;grid-auto-flow:column;grid-auto-columns:76%;gap:12px;overflow-x:auto;padding-block:18px;scrollbar-width:none}
+.quote{border:1px dashed var(--line);border-radius:14px;padding:22px;min-height:170px;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:6px;color:var(--muted)}
+.quote b{font-weight:500;color:var(--ink)}
+.make{background:var(--card);text-align:center;padding:36px 20px}
+.make p{max-width:52ch;margin:8px auto 18px;color:var(--muted)}
+.call{position:fixed;inset-inline-end:14px;bottom:14px;z-index:15;width:56px;height:56px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px #0003}
+footer{background:var(--accent);color:#fff;border:0;text-align:center}
+@media(min-width:720px){
+  .badges{grid-template-columns:repeat(4,1fr)}
+  .duo{grid-template-columns:1fr 1fr}
+  .shelf{grid-auto-columns:calc(25% - 8px)}
+  .quotes{grid-auto-columns:calc(33.3% - 8px)}
+  .grid{grid-template-columns:repeat(4,1fr)}
+  .rail{justify-content:center;gap:36px}.round,.round img{width:128px}.round img{height:128px}
+}
+</style>
+</head>
+<body>
+<div class="announce">توصيل لكل المحافظات · الدفع كاش عند الاستلام</div>
+<header><div class="wrap bar" style="padding-block:8px">
+  <div class="side"><details class="menu"><summary class="icon" aria-label="القائمة"><svg viewBox="0 0 24 24"><path d="M4 9h16M4 15h16"/></svg></summary>
+    <nav><a href="#/">الرئيسية</a><a href="#/shop">كل المنتجات</a><a href="#/shop/turkish">بن تركي</a><a href="#/shop/espresso">إسبريسو</a><a href="#/shop/tools">أدوات القهوة</a><a href="#/quiz">اختار قهوتك</a><a href="#/branches">الفروع</a><a href="#/story">قصتنا</a></nav></details></div>
+  <a class="logo" href="#/"><img alt="بن العروبة"></a>
+  <div class="side end"><a class="icon" href="#/cart" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 016 0v2"/></svg><span data-count hidden></span></a></div>
+</div></header>
+<main id="app"></main>
+<footer><div class="wrap"><a href="tel:15708">الخط الساخن 15708</a> <a href="#/branches">الفروع</a> <a href="#/story">قصتنا</a></div></footer>
+<a class="call" href="tel:15708" aria-label="اتصل بالخط الساخن"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></a>
+<dialog id="sheet"></dialog><div id="toast" role="status"></div>
+<script src="../shared/data.js"></script>
+<script>
+document.querySelector('.logo img').src = DATA.img.logo;
+// Colour of each choice follows the pack colour.
+const SWATCH = { 'فاتح': '#1b98d5', 'وسط': '#ee8a1d', 'غامق': '#c4175c', 'كلاسيك': '#e0902a', 'شيكولاتة': '#6b3a1f', 'بندق': '#8fae3c' };
+const price = n => `${n.toLocaleString('en-US')} <small>ج.م</small>`;
+document.addEventListener('click', e => {
+  const m = document.querySelector('details.menu'); if (!e.target.closest('summary')) m.open = false;
+  const d = e.target.closest('.dot'); if (!d) return;
+  const [id, i] = d.dataset.pick.split('|'), v = DATA.products.find(p => p.id === id).variants[+i], card = d.closest('.card');
+  card.querySelector('img').src = v.img;
+  card.querySelector('.price').innerHTML = price(v.price);
+  card.querySelector('.add').dataset.add = d.dataset.pick;
+  card.querySelectorAll('.dot').forEach(x => x.setAttribute('aria-pressed', x === d));
+});
+window.THEME = {
+  id: 'g',
+  card: (p, h) => {
+    // Roast or flavour is chosen on the card itself; other products keep the shared quick sheet.
+    const axis = p.axes.find(a => a.values.every(v => SWATCH[v]));
+    const at = val => p.variants.findIndex(v => v.o[axis.k] === val);
+    const first = axis ? 0 : -1, v = p.variants[0];
+    const dots = axis ? axis.values.map((val, n) => `<button class="dot" data-pick="${p.id}|${at(val)}" style="--c:${SWATCH[val]}" aria-label="${val}" aria-pressed="${n === first}"><i></i></button>`).join('') : '';
+    const spiced = p.axes.some(a => a.k === 'spice');
+    return `<article class="card"><a class="pic" href="#/p/${p.id}"><img loading="lazy" src="${v.img}" alt="${p.name}">${p.tag ? `<span class="tag">${p.tag}</span>` : ''}</a>
+      <h3><a href="#/p/${p.id}">${p.name}${spiced ? ' · سادة' : ''}</a></h3><span class="price">${h.money(v.price)}</span><div class="dotsrow">${dots}</div>
+      ${axis ? `<button class="btn add" data-add="${p.id}|0">أضف للسلة</button>` : h.addBtn(p)}</article>`;
+  },
+  home: h => {
+    const shot = id => h.prod(id).variants[0].img;
+    const shelf = ids => `<div class="shelf">${ids.map(id => THEME.card(h.prod(id), h)).join('')}</div>`;
+    const block = (img, alt, kicker, word, text, link, more, ids) => `
+      <a class="banner" href="${link}"><img loading="lazy" src="${img}" alt="${alt}"></a>
+      <section class="wrap"><h2>${kicker} <em>${word}</em></h2><p class="sub">${text}</p><a class="more" href="${link}">${more}</a>${shelf(ids)}</section>`;
+    return `
+    <section class="hero"><img src="${h.img.cover}" alt="عبوات توليفة العروبة" fetchpriority="high"><div class="wrap"><small>بن العروبة · من 1945</small><h1>مزاجك له أصول</h1><p>بن تركي وإسبريسو وفرنساوي، من مصنعنا لباب بيتك.</p><a class="btn" href="#/shop">تسوق كل المنتجات</a></div></section>
+    <section class="wrap"><h2>اكتشف <em>مجموعتنا</em></h2><div class="rail">${[['turkish', 'بن تركي', 'orouba'], ['espresso', 'إسبريسو', 'espresso'], ['espresso', 'كبسولات', 'capsules'], ['french', 'فرنساوي', 'french'], ['instant', 'سريعة', 'ready'], ['tools', 'أدوات', 'burner']].map(([c, n, id]) => `<a class="round" href="#/shop/${c}"><img src="${shot(id)}" alt="">${n}</a>`).join('')}</div></section>
+    <div class="badges">${[['M3 7h11v10H3zM14 10h4l3 3v4h-7', 'توصيل لباب البيت', 'من يومين لـ5 أيام'], ['M3 6h18v12H3zM12 15a3 3 0 100-6 3 3 0 000 6', 'كاش عند الاستلام', 'من غير دفع مقدم'], ['M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z', '12 فرع', 'اطلب واستلم'], ['M4 9h13v5a6 6 0 01-12 0zM17 10h2a2 2 0 010 4h-2M8 3v3M12 3v3', 'من 1945', 'خبرة في البن']].map(([d, t, s]) => `<div><svg viewBox="0 0 24 24"><path d="${d}"/></svg><b>${t}</b>${s}</div>`).join('')}</div>
+    <section class="wrap"><div class="duo"><a href="#/shop/turkish"><img loading="lazy" src="${h.img.orange}" alt=""><span>للكنكة<small>اكتشف البن التركي</small></span></a><a href="#/shop/espresso"><img loading="lazy" src="${shot('espresso')}" alt=""><span>للماكينة<small>إسبريسو وكبسولات</small></span></a></div></section>
+    <section class="wrap"><h2>اختيارات <em>العروبة</em></h2><p class="sub">دوس على اللون علشان تغير التحميص أو النكهة.</p>${shelf(['orouba', 'special', 'french', 'sachets', 'arabic'])}</section>
+    ${block(h.img.blue, 'بن مخصوص', 'البن', 'المخصوص', 'سادة أو بالتحويجة المخصوص، بثلاث درجات تحميص.', '#/shop/turkish', 'اكتشف البن التركي', ['special', 'orouba', 'sachets', 'arabic'])}
+    ${block(h.img.brass, 'أدوات القهوة', 'القهوة على', 'أصولها', 'كنكة وسبرتاية، علشان الوش يطلع زي ما تحبه.', '#/shop/tools', 'اكتشف الأدوات', ['burner', 'pot'])}
+    ${block(h.img.pour, 'صب القهوة في الفنجان', 'للماكينة', 'وللسرعة', 'إسبريسو وكبسولات وقهوة سريعة التحضير.', '#/shop', 'كل المنتجات', ['espresso', 'capsules', 'ready', 'mix'])}
+    <section class="wrap"><h2>بكلماتهم <em>الخاصة</em></h2><p class="sub">مكان رسائل العملاء الحقيقية، تتضاف بعد ما تبعتوها لنا.</p><div class="quotes">${['رسالة على واتساب', 'تعليق على فيسبوك', 'رسالة على إنستجرام'].map(t => `<div class="quote"><b>${t}</b><span>صورة رسالة حقيقية من عميل</span></div>`).join('')}</div></section>
+    <section class="make"><h2>قهوتك <em>على مزاجك</em></h2><p>3 أسئلة، ونرشح لك التحميص والتحويجة اللي تناسبك.</p><a class="btn" href="#/quiz">اختار قهوتك</a></section>
+    <section class="wrap"><h2>بيثقوا <em>فينا</em></h2>${h.partners()}</section>`;
+  }
+};
+</script>
+<script src="../shared/core.js"></script>
+</body>
+</html>

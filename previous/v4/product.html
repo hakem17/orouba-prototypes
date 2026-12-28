@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-design="4">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>منتج من بن العروبة</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<script>try{var m=new URLSearchParams(location.search).get('motion');if(m)localStorage.setItem('motion',m);m=localStorage.getItem('motion');if(m==='on'||(m!=='off'&&!matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('motion')}catch(e){}</script>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="../rtl.css">
+</head>
+<body data-page="product" data-product>
+<main>
+
+<div id="view"></div>
+<section><div class="head"><h2>كمان على<br><em>الرف.</em></h2><a class="link" href="shop.html">كل المنتجات</a></div><div class="grid" id="related"></div></section>
+</main>
+<script src="../app.js"></script>
+<script src="ui.js"></script>
+<script>
+// Text, sizes and intensity as published on oroubacoffee.com, in the same order as P
+const base='توليفة العروبة الأصلية مزيج من أجود أنواع حبوب الأرابيكا والروبوستا، لطعم قوي وقوام مظبوط ورائحة مميزة.';
+const arabica='حبوب أرابيكا 100%، قوة خفيفة وقوام متوسط ولمسة توابل، مناسبة للقهوة السادة.';
+const classic='تحميص وسط غامق، طعم قوي وقوام كامل بلمسة شوكولاتة. مناسب لمشروبات اللبن.';
+const instant='قهوة سريعة التحضير من مزيج أجود حبوب البن، بطعم غني ورائحة مميزة.';
+const pods='مناسبة لماكينات نسبريسو';
+// [description, size, intensity, note]
+const D=[[base,'200 جم'],[base,'200 جم'],[base,'200 جم'],[base,'12 كيس × 10 جم (120 جم)'],
+[arabica,'',6],[classic,'',7],[arabica,'10 كبسولات',6,pods],[classic,'10 كبسولات',0,pods],
+[instant,'180 جم'],[instant,'50 جم'],
+['توليفة فاخرة من الأرابيكا والروبوستا بطعم ناعم ومتوازن ورائحة راقية، بتحميص على مهل وتجفيف بالتجميد.','45 جم'],
+['تجربة قهوة ناعمة وغنية وعطرة، من توليفة فاخرة من الأرابيكا والروبوستا لطعم مركز.','50 جم'],
+['قهوة سريعة التحضير مع مبيض غني.','12 كيس × 11 جم'],
+['قهوة سريعة التحضير مع مبيض غني ومحلاة بالسكر.','12 كيس × 18 جم']];
+
+const q=new URLSearchParams(location.search).get('id');
+const id=P[q]&&q!==null?+q:0;
+const [name,price,cat,src,col]=P[id],[text,size,power,note]=D[id];
+let qty=1;
+document.title=name+'، بن العروبة';
+const facts=[['النوع',cat],['الحجم',size],['التحميص',{light:'فاتح',medium:'وسط',cardamom:'وسط'}[col]],['معلومة',note]].filter(f=>f[1]);
+$('#view').innerHTML=`<nav class="crumbs" aria-label="مسار الصفحة"><a href="shop.html">المتجر</a> / <span>${cat}</span></nav>
+<div class="product">
+<figure class="shot" style="--c:${col?`var(--${col})`:'var(--card)'}">${img(src,name).replace('loading="lazy"','')}</figure>
+<div class="info">
+<h1>${name}</h1>
+<p class="cost" id="cost">${price} ج.م</p>
+<p class="lead">${text}</p>
+${power?`<div class="power"><b>القوة ${power} من 10</b><div aria-hidden="true">${Array.from({length:10},(_,i)=>`<i class="${i<power?'on':''}"></i>`).join('')}</div></div>`:''}
+<div class="buy"><div class="stepper"><button type="button" data-step="-1" aria-label="قلّل الكمية">−</button><output id="qty" aria-live="polite">1</output><button type="button" data-step="1" aria-label="زوّد الكمية">+</button></div>
+<button class="btn" id="add" data-add="${id}" data-qty="1">أضف للسلة</button></div>
+<dl>${facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+<p class="muted">عندك سؤال؟ كلمنا على <a class="link" href="tel:15708">15708</a> أو <a class="link" href="branches.html">زور فرع</a>.</p>
+</div></div>`;
+$('#view').addEventListener('click',e=>{
+ const s=e.target.dataset.step;if(!s)return;
+ qty=Math.min(20,Math.max(1,qty+ +s));
+ $('#qty').textContent=qty;$('#add').dataset.qty=qty;$('#cost').textContent=price*qty+' ج.م';
+});
+const others=P.map((_,i)=>i).filter(i=>i!==id);
+$('#related').innerHTML=[...others.filter(i=>P[i][2]===cat),...others.filter(i=>P[i][2]!==cat)].slice(0,4).map(card).join('');
+</script>
+</body>
+</html>

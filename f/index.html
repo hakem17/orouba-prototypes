@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بن العروبة - البوكس</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+/* Direction F: white and deep green, boxes first, quick add, bottom bar. */
+:root{--bg:#fff;--card:#f3f6f4;--ink:#10322c;--muted:#56706a;--line:#dde7e3;--accent:#0b4a40;--accent-text:#0b4a40;--on-accent:#fff;--radius:10px;--display:'Cairo',sans-serif;--body:'Cairo',sans-serif;--orange:#d9600f;--toast:80px}
+body{padding-bottom:70px}
+h1,h2{font-weight:900}h2{text-align:center;font-size:clamp(23px,5vw,32px)}
+svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.strip{background:var(--accent);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:6px 12px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;padding-block:8px}
+.logo img{height:46px;width:auto}
+.icon{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:44px;min-height:44px;text-decoration:none;background:none;border:0}
+details summary{list-style:none;cursor:pointer}
+details nav{position:absolute;inset-inline:0;top:100%;background:#fff;border-bottom:2px solid var(--accent);padding:8px 20px 16px}
+details nav a{display:block;padding:11px 0;font-weight:700;text-decoration:none;border-bottom:1px solid var(--line)}
+.slider{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:clamp(300px,45vw,480px);background:#14100d;color:#fff;text-decoration:none}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.slide div{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:10px;padding:20px}
+.slide b{font-size:clamp(30px,7vw,54px);font-weight:900;line-height:1.35}
+.slide em{font-style:normal;background:var(--orange);padding:6px 26px;border-radius:40px;font-weight:700}
+.dots{display:flex;justify-content:center}.dots button{width:44px;height:44px;border:0;background:none}
+.dots i{display:block;width:9px;height:9px;margin:auto;border-radius:50%;background:var(--line)}.dots [aria-current] i{background:var(--accent)}
+.rail{display:flex;gap:12px;overflow-x:auto;padding-block:14px;scrollbar-width:none}
+.round{flex:0 0 auto;width:92px;text-align:center;text-decoration:none;font-size:13px;font-weight:700;line-height:1.4}
+.round img{width:92px;height:92px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);padding:2px;margin-bottom:6px}
+.boxes{display:grid;gap:16px;margin-top:14px}
+.box{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.box .imgs{display:grid;grid-template-columns:repeat(3,1fr);background:var(--card)}.box .imgs img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.box div.txt{padding:14px;text-align:center;flex:1;display:flex;flex-direction:column;gap:6px}
+.box h3{font-weight:900}.box p{color:var(--muted);font-size:14px;flex:1}
+.draft{text-align:center;font-size:13px;color:var(--muted)}
+.grid{gap:10px}
+.card{display:flex;flex-direction:column;text-align:center}
+.card .pic{position:relative;display:block}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--radius);background:var(--card)}
+.tag{position:absolute;top:8px;inset-inline-start:8px;background:var(--orange);color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:0 8px}
+.card small.brand{color:var(--muted);font-size:12px;margin-top:8px}
+.card h3{font-size:15px;flex:1}.card h3 a{text-decoration:none}
+.card .price{font-size:18px}
+.card .add{width:100%;min-height:44px;font-size:14px;margin-top:6px;padding-inline:6px}
+.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--card);border-radius:var(--radius);padding:18px 8px;text-align:center;font-size:13px;font-weight:700}
+.perks svg{width:34px;height:34px;display:block;margin:0 auto 6px}
+.more{display:block;margin:18px auto 0;width:max-content}
+.tabs{position:fixed;bottom:0;inset-inline:0;z-index:20;display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px #0001}
+.tabs a{min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;text-decoration:none;color:var(--muted)}
+.tabs a[data-on]{color:var(--accent);font-weight:700}
+@media(min-width:720px){.boxes{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(4,1fr);gap:18px}.round,.round img{width:130px}.round img{height:130px}.rail{justify-content:center}.tabs{max-width:520px;margin-inline:auto;border-radius:16px 16px 0 0}}
+</style>
+</head>
+<body>
+<div class="strip">توصيل للقاهرة والجيزة خلال يومين · كاش عند الاستلام</div>
+<header><div class="wrap bar" style="padding-block:8px">
+  <details class="menu"><summary class="icon" aria-label="القائمة"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+    <nav><a href="#/shop">كل المنتجات</a><a href="#/shop/turkish">بن تركي</a><a href="#/shop/espresso">إسبريسو</a><a href="#/quiz">اختار قهوتك</a><a href="#/branches">الفروع</a><a href="#/story">قصتنا</a></nav></details>
+  <a class="logo" href="#/"><img alt="بن العروبة"></a>
+  <a class="icon" href="#/cart" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 016 0v2"/></svg><span data-count hidden></span></a>
+</div></header>
+<main id="app"></main>
+<footer><div class="wrap"><a href="tel:15708">الخط الساخن 15708</a> <a href="#/story">من 1945</a></div></footer>
+<nav class="tabs" aria-label="التنقل">
+  <a href="#/" data-nav="home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>الرئيسية</a>
+  <a href="#/shop" data-nav="shop"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>المنتجات</a>
+  <a href="#/cart" data-nav="cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 016 0v2"/></svg><span>السلة <span data-count hidden></span></span></a>
+  <a href="tel:15708"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>اتصل بينا</a>
+</nav>
+<dialog id="sheet"></dialog><div id="toast" role="status"></div>
+<script src="../shared/data.js"></script>
+<script>
+document.querySelector('.logo img').src = DATA.img.logo;
+document.addEventListener('click', e => {
+  const m = document.querySelector('details.menu'); if (!e.target.closest('summary')) m.open = false;
+  const dot = e.target.closest('[data-slide]');
+  if (dot) document.querySelector('.slide:nth-child(' + (+dot.dataset.slide + 1) + ')').scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
+});
+document.addEventListener('scroll', e => {
+  if (!e.target.classList?.contains('slider')) return;
+  const n = Math.round(Math.abs(e.target.scrollLeft) / e.target.clientWidth);
+  document.querySelectorAll('[data-slide]').forEach((d, i) => d.toggleAttribute('aria-current', i === n));
+}, true);
+window.THEME = {
+  id: 'f',
+  card: (p, h) => `<article class="card"><a class="pic" href="#/p/${p.id}"><img loading="lazy" src="${p.variants[0].img}" alt="${p.name}">${p.tag ? `<span class="tag">${p.tag}</span>` : ''}</a>
+    <small class="brand">بن العروبة</small><h3><a href="#/p/${p.id}">${p.name}</a></h3><span class="price">${p.variants.some(v => v.price !== h.from(p)) ? '<small>من </small>' : ''}${h.money(h.from(p))}</span>${h.addBtn(p)}</article>`,
+  home: h => {
+    // Box contents are [product id, variant index]; the price is the plain sum of current prices.
+    const boxes = [
+      ['بوكس تجربة التحميص', 'توليفة العروبة سادة: فاتح ووسط وغامق.', [['orouba', 0], ['orouba', 1], ['orouba', 2]]],
+      ['بوكس المزاج الفرنساوي', 'التلات نكهات: كلاسيك وشيكولاتة وبندق.', [['french', 0], ['french', 1], ['french', 2]]],
+      ['بوكس القعدة على أصولها', 'بن مخصوص وسبرتاية وكنكة.', [['special', 1], ['burner', 0], ['pot', 0]]]];
+    const grid = ids => `<div class="grid">${ids.map(id => THEME.card(h.prod(id), h)).join('')}</div><a class="btn ghost more" href="#/shop">عرض كل المنتجات</a>`;
+    return `
+    <div class="slider">${[['بوكسات العروبة<br>جرّب أكتر من مزاج', 'شوف المنتجات', h.img.cover, '#/shop'], ['مش عارف تختار؟<br>3 أسئلة بس', 'اختار قهوتك', h.img.pour, '#/quiz'], ['بن مخصوص<br>من 1945', 'اطلب دلوقتي', h.img.brass, '#/p/special']].map(([t, c, s, l]) =>
+      `<a class="slide" href="${l}"><img src="${s}" alt=""><div><b>${t}</b><em>${c}</em></div></a>`).join('')}</div>
+    <div class="dots">${[0, 1, 2].map(i => `<button data-slide="${i}" aria-label="الشريحة ${i + 1}" ${i ? '' : 'aria-current="true"'}><i></i></button>`).join('')}</div>
+    <div class="wrap" style="padding-block:4px"><div class="rail">${[['turkish', 'بن تركي', 'orouba'], ['espresso', 'إسبريسو', 'espresso'], ['french', 'فرنساوي', 'french'], ['instant', 'سريعة', 'ready'], ['tools', 'أدوات', 'pot']].map(([c, n, id]) => `<a class="round" href="#/shop/${c}"><img src="${h.prod(id).variants[0].img}" alt="">${n}</a>`).join('')}</div></div>
+    <section class="wrap"><h2>بوكسات العروبة</h2><p class="draft">بوكسات مقترحة من منتجاتكم، بالسعر الحالي ومن غير خصم لحد ما تعتمدوها.</p><div class="boxes">${boxes.map(([name, desc, items]) => {
+      const vs = items.map(([id, v]) => h.prod(id).variants[v]);
+      return `<article class="box"><div class="imgs">${vs.map(v => `<img loading="lazy" src="${v.img}" alt="">`).join('')}</div><div class="txt"><h3>${name}</h3><p>${desc}</p><span class="price">${h.money(vs.reduce((s, v) => s + v.price, 0))}</span><button class="btn add" data-add="${items.map(x => x.join('|')).join(',')}">أضف البوكس للسلة</button></div></article>`;
+    }).join('')}</div></section>
+    <section class="wrap"><h2>قهوة البيت</h2>${grid(['orouba', 'special', 'sachets', 'ready'])}</section>
+    <section class="wrap"><div class="perks"><div><svg viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/></svg>توصيل لكل المحافظات</div><div><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM12 15a3 3 0 100-6 3 3 0 000 6"/></svg>كاش عند الاستلام</div><div><svg viewBox="0 0 24 24"><path d="M4 9h13v5a6 6 0 01-12 0zM17 10h2a2 2 0 010 4h-2M8 3v3M12 3v3"/></svg>من 1945</div></div></section>
+    <section class="wrap"><h2>للماكينة</h2>${grid(['espresso', 'capsules', 'french', 'mix'])}</section>
+    <section class="wrap"><h2>موثوق من</h2>${h.partners()}</section>`;
+  }
+};
+</script>
+<script src="../shared/core.js"></script>
+</body>
+</html>

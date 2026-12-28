@@ -1,0 +1,13 @@
+/* Design tokens: modern minimal, colour taken from the packaging */
+:root{
+  --bg:#ffffff;--surface:#f4f4f2;--text:#111110;--muted:#62625d;--line:#e4e4df;
+  --invert-bg:#111110;--invert-text:#ffffff;
+  --light:#1b98d5;--medium:#ee8a1d;--cardamom:#111110;--accent-text:#9a5200;
+  --s1:4px;--s2:8px;--s3:16px;--s4:24px;--s5:40px;--s6:64px;--s7:clamp(72px,10vw,136px);
+  --display:"Bricolage Grotesque",sans-serif;--body:"Instrument Sans",sans-serif;
+  --radius:4px;--wrap:1240px;
+}
+:root[data-theme="dark"]{
+  --bg:#111110;--surface:#1c1c1a;--text:#ecece8;--muted:#a3a39c;--line:#31312d;
+  --invert-bg:#ecece8;--invert-text:#111110;--cardamom:#ecece8;--accent-text:#f3a14a;
+}
